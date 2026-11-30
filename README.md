@@ -12,7 +12,9 @@ Andy has a hosted MCP server. Connect Claude, Claude Code, Codex, Cursor or any 
 - **Needs:** an Andy workspace on the Pro Max plan.
 - **Setup guide:** [andypartner.com/en/mcp](https://andypartner.com/en/mcp) · en español: [andypartner.com/mcp](https://andypartner.com/mcp)
 
-The server is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.Andesphere/andy`.
+The server is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.Andesphere/andy` and on [Glama](https://glama.ai/mcp/connectors/io.github.Andesphere/andy).
+
+[![Andy MCP connector](https://glama.ai/mcp/connectors/io.github.Andesphere/andy/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Andesphere/andy)
 
 ## Status
 
