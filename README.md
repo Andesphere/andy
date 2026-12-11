@@ -4,9 +4,16 @@ Andy is an AI agent for small businesses. It answers customers on WhatsApp, Inst
 
 **Try it:** [andypartner.com](https://andypartner.com) · **Docs:** [docs.andypartner.com](https://docs.andypartner.com)
 
+## Integrations
+
+- **Encuadrado (Chile):** native API booking across up to 10 professionals per Sales Agent — real-time availability, direct appointment creation, Chilean RUT/comuna validation, and payment-link sharing over WhatsApp, Web Widget, and Instagram. [Landing (ES)](https://andypartner.com/solutions/chatbot-ia-encuadrado) · [Docs (ES)](https://docs.andypartner.com/encuadrado) · [Docs (EN)](https://docs.andypartner.com/en/encuadrado)
+- **Google Calendar:** native availability checks, appointment booking, rescheduling, and cancellation from chat. [Docs (ES)](https://docs.andypartner.com/google-calendar) · [Docs (EN)](https://docs.andypartner.com/en/google-calendar)
+- **Bsale (Chile & LatAm):** read-only catalog and stock sync so your agent quotes current products and availability.
+- **Channels:** WhatsApp Business (Official API & Directo), Instagram DM, Facebook Messenger, TikTok Messaging, and embeddable Web Widget.
+
 ## Use Andy from Claude (MCP)
 
-Andy has a hosted MCP server. Connect Claude, Claude Code, Codex, Cursor or any other MCP client, then run your workspace by chat: read customer conversations, approve posts and update what your agents know.
+Andy has a hosted MCP server. Connect Claude, Claude Code, Codex, Cursor or any other MCP client, then run your workspace by chat: read customer conversations, configure Encuadrado or Google Calendar booking, approve posts and update what your agents know.
 
 - **Server URL:** `https://app.andypartner.com/api/mcp` (Streamable HTTP). You sign in with your Andy account, so there is no API key to paste.
 - **Needs:** an Andy workspace on the Pro Max plan.

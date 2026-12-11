@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Andesphere/andy",
   "title": "Andy",
-  "description": "Run Andy, the AI agent for WhatsApp and Instagram: read chats, approve posts, update your agents.",
-  "version": "1.0.0",
+  "description": "AI agent for WhatsApp & Instagram: read chats, book on Encuadrado & Google Calendar, update agents.",
+  "version": "1.0.1",
   "websiteUrl": "https://andypartner.com/en/mcp",
   "icons": [
     {
