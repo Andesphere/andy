@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Andesphere/andy",
-  "title": "Andy",
-  "description": "AI agent for WhatsApp & Instagram: read chats, book on Encuadrado & Google Calendar, update agents.",
-  "version": "1.0.1",
+  "title": "Andy Partner",
+  "description": "Draft social posts into your approval queue and preview how your Andy AI agent answers customers.",
+  "version": "1.1.0",
   "websiteUrl": "https://andypartner.com/en/mcp",
   "icons": [
     {
@@ -21,7 +21,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://app.andypartner.com/api/mcp"
+      "url": "https://app.andypartner.com/api/mcp/directory"
     }
   ]
 }
